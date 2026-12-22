@@ -40,9 +40,10 @@ Input:
 9 3 7
 4 8 2
 6 1 5
-
+```
 
 Output:
+```python
 Original Array:
 [[9 3 7]
  [4 8 2]
