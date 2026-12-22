@@ -43,10 +43,11 @@ Input:
 ```
 
 Output:
-```
+```python
 Updated Array:
 [[ 1 10  3]
  [ 4 20  6]
  [ 7 30  9]]
 ```
 ## Result
+Thus, the NumPy program to delete the second column and insert a new column at the same position using np.delete() and np.insert() was executed successfully.
